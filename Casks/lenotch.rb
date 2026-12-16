@@ -1,6 +1,6 @@
 cask "lenotch" do
-  version "2.15.2"
-  sha256 "16d98988f8a1e458e55d35435cfe809416d0f0366e94eb93f08c4a79fad7007b"
+  version "2.16"
+  sha256 "ecc35475f147041bc01314f57311cd955a587aca34dc57d30754b102470fa5a3"
 
   url "https://github.com/lephorx/lenotch/releases/download/v#{version}/Lenotch.dmg"
   name "Lenotch"
